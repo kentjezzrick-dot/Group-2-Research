@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>FarmWise | Crop prices</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+    <link href="../css/style.css" rel="stylesheet" />
+</head>
+
+<body>
+    <div class="app-shell">
+        <aside class="sidebar" id="sidebar"><a class="brand" href="home.html"><span class="brand-mark"><i
+                        class="bi bi-flower1"></i></span><span>FarmWise<small>Grow smarter</small></span></a>
+            <div class="user-mini">
+                <div class="avatar">JD</div>
+                <div><strong>Hello, Farmer!</strong><small>Welcome back</small></div>
+            </div>
+            <nav class="side-nav"><a class="" data-page="home" href="home.html"><i class="bi bi-house-door"></i>
+                    Home</a><a class="" data-page="top-selling" href="top-selling.html"><i
+                        class="bi bi-graph-up-arrow"></i> Top-selling items</a><a class="" data-page="products"
+                    href="products.html"><i class="bi bi-basket"></i> Available products</a><a class="active"
+                    data-page="prices" href="prices.html"><i class="bi bi-currency-exchange"></i> Crop prices</a><a
+                    class="" data-page="market-comparison" href="market-comparison.html"><i class="bi bi-shop"></i>
+                    Market Comparison</a><a class="" data-page="history" href="history.html"><i
+                        class="bi bi-clock-history"></i> Price history</a><a class="" data-page="calculator"
+                    href="calculator.html"><i class="bi bi-calculator"></i> Earnings calculator</a><a class=""
+                    data-page="profile" href="profile.html"><i class="bi bi-person"></i> User profile</a></nav><a
+                class="logout" href="../login.html"><i class="bi bi-box-arrow-left"></i> Log out</a>
+        </aside>
+        <main class="main-area">
+            <header class="topbar"><button class="btn menu-btn d-lg-none" id="menuToggle"><i
+                        class="bi bi-list"></i></button>
+                <div class="page-label"><span class="green-dot"></span><span id="pageTitle">Crop prices</span></div>
+                <div class="top-actions"><span class="date-label"><i class="bi bi-calendar3"></i> FarmWise Market</span>
+                    <div class="avatar small-avatar">JD</div>
+                </div>
+            </header>
+            <section class="active-section content-section" id="prices">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">MARKET WATCH</p>
+                        <h1>Crop prices</h1>
+                        <p class="muted">Temporary demonstration prices for all 16 crops. These are sample values, not
+                            verified market quotations.</p>
+                    </div>
+                </div>
+                <div class="table-responsive panel">
+                    <table class="table align-middle mb-0">
+                        <thead>
+                            <tr>
+                                <th>Crop</th>
+                                <th>Farm price</th>
+                                <th>Market price</th>
+                                <th>Difference</th>
+                            </tr>
+                        </thead>
+                        <tbody id="priceRows"></tbody>
+                    </table>
+                </div>
+            </section>
+            <footer class="footer-note">© 2026 FarmWise · Helping farmers make informed market decisions.</footer>
+        </main>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/app.js"></script>
+</body>
+
+</html>
